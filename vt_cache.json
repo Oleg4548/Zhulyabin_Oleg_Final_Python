@@ -1,0 +1,23 @@
+{
+    "9.9.9.9": {
+        "malicious": 0,
+        "suspicious": 1,
+        "undetected": 35,
+        "harmless": 56,
+        "timeout": 0
+    },
+    "8.8.8.8": {
+        "malicious": 0,
+        "suspicious": 0,
+        "undetected": 38,
+        "harmless": 54,
+        "timeout": 0
+    },
+    "1.1.1.1": {
+        "malicious": 0,
+        "suspicious": 0,
+        "undetected": 34,
+        "harmless": 58,
+        "timeout": 0
+    }
+}

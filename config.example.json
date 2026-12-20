@@ -1,0 +1,11 @@
+{
+    "logs": "eve.json",
+    "cache": "vt_cache.json",
+    "output_dir": "results",
+    "format": "both",
+    "timeout": 15,
+    "medium_threshold": 25,
+    "high_threshold": 50,
+    "critical_threshold": 75,
+    "offline": false
+}
